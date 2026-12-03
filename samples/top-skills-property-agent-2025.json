@@ -1,0 +1,265 @@
+{
+  "id": "demo-34a95ace-5488-4b17-9214-279b6f6a1e7d",
+  "title": "2025 Property Agent Excellence & Digital Mastery (Mid)",
+  "description": "Evaluates 99 Group and Rumah123 property professionals on digital listing optimization, consultative negotiation, CRM analytics, and transaction compliance.",
+  "topic": "Top skills of a property agent in 2025",
+  "difficulty": "Mid",
+  "language": "English",
+  "questionCount": 10,
+  "generatedAt": "2026-12-03T06:25:26.213Z",
+  "source": "demo",
+  "model": "demo-fallback-curated-v1",
+  "attempts": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "A Rumah123 inquiry arrives via WhatsApp at 10:15 AM from a buyer asking about KPR eligibility for a Rp 1.8B townhouse. What is the best first-response practice?",
+      "category": "PropTech & CRM Analytics",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait 48 hours to batch-reply to all weekly leads at once"
+        },
+        {
+          "id": "B",
+          "text": "Send only a PDF price list with no follow-up question"
+        },
+        {
+          "id": "C",
+          "text": "Respond within minutes confirming unit availability, asking 2 concise discovery questions (budget/timeline), and offering viewing slots"
+        },
+        {
+          "id": "D",
+          "text": "Ask the buyer to submit a signed PPJB before sharing the exact street cluster"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Speed-to-lead strongly correlates with viewing conversion in digital property portals. Combining a fast response with brief consultative discovery and concrete viewing options keeps momentum high without overwhelming the buyer."
+    },
+    {
+      "id": 2,
+      "question": "An agent gets 120 listing views in two weeks on Rumah123 but only 1 inquiry. Which diagnostic step should the agent take first?",
+      "category": "PropTech & CRM Analytics",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delete the listing and create five duplicate listings with different phone numbers"
+        },
+        {
+          "id": "B",
+          "text": "Audit price competitiveness against similar nearby comps, verify certificate/tax clarity, and refresh the lead photo and description CTA"
+        },
+        {
+          "id": "C",
+          "text": "Increase the asking price by 20% to signal luxury positioning"
+        },
+        {
+          "id": "D",
+          "text": "Disable WhatsApp inquiries and accept phone calls only after midnight"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "High impressions/views paired with low inquiry conversion usually point to a mismatch in asking price versus comparable units, unclear property specs, or weak visual trust. Duplicating listings hurts quality scores and frustrates users."
+    },
+    {
+      "id": 3,
+      "question": "A seller insists on listing their secondary home 25% above recent closed transactions in the same cluster. What is the most effective advisory approach?",
+      "category": "Client Advisory & Negotiation",
+      "options": [
+        {
+          "id": "A",
+          "text": "Present Comparative Market Analysis (CMA) data showing active competition, recent closed comps, and how overpricing extends days-on-market"
+        },
+        {
+          "id": "B",
+          "text": "Agree verbally, then secretly tell buyers they can offer 30% below asking without informing the seller"
+        },
+        {
+          "id": "C",
+          "text": "Refuse to communicate any buyer feedback for 90 days"
+        },
+        {
+          "id": "D",
+          "text": "Post the listing at a lower price without the seller's knowledge"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Objective CMA evidence—comparing active portal supply and realistic transaction benchmarks—helps sellers align expectations without feeling confronted. Misrepresenting prices to either party violates agency ethics."
+    },
+    {
+      "id": 4,
+      "question": "Why is pre-qualifying a buyer's KPR readiness before multi-property touring an essential 2025 agent skill?",
+      "category": "Client Advisory & Negotiation",
+      "options": [
+        {
+          "id": "A",
+          "text": "It ensures buyers target homes aligned with realistic bank appraisal, DP capacity, and SLIK OJK standing, preventing late-stage deal collapse"
+        },
+        {
+          "id": "B",
+          "text": "Because agents legally approve or reject KPR loans on behalf of Bank Indonesia"
+        },
+        {
+          "id": "C",
+          "text": "It eliminates the need for buyers to pay BPHTB upon AJB signing"
+        },
+        {
+          "id": "D",
+          "text": "So agents can charge buyers a non-refundable consultation fee before showing listings"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Late KPR rejections due to debt-service ratio limits or SLIK OJK records waste weeks for buyers, sellers, and agents. Early financial alignment keeps the pipeline realistic and improves closing rates."
+    },
+    {
+      "id": 5,
+      "question": "Under professional brokerage standards (such as AREBI) and 99 Group listing policies, how must a verified listing represent property specs?",
+      "category": "Compliance & Market Ethics",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use AI-edited photos that remove adjacent high-voltage towers or narrow access roads"
+        },
+        {
+          "id": "B",
+          "text": "Provide accurate land/building area (LT/LB), genuine photos of the actual unit, transparent status, and authorized marketing consent"
+        },
+        {
+          "id": "C",
+          "text": "Publish sold-out 'bait' listings at 40% below market to collect phone numbers"
+        },
+        {
+          "id": "D",
+          "text": "List a unit as SHM even when it is still an unsplit developer PPJB"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Authentic specs, real imagery, and owner authorization protect portal trust, reduce buyer churn, and prevent regulatory or platform penalties caused by bait-and-switch tactics."
+    },
+    {
+      "id": 6,
+      "question": "How should an agent handle a listing's price and availability status on Rumah123 immediately after a binding booking fee (tanda jadi) or PPJB is signed?",
+      "category": "Digital Listing Optimization",
+      "options": [
+        {
+          "id": "A",
+          "text": "Leave it active for six more months as an 'always available' lead magnet"
+        },
+        {
+          "id": "B",
+          "text": "Update the listing status promptly (e.g., under offer/sold) and redirect active inquiries transparently to comparable available inventory"
+        },
+        {
+          "id": "C",
+          "text": "Raise the listing price by 50% so nobody calls"
+        },
+        {
+          "id": "D",
+          "text": "Tell callers the unit is still free and collect a second tanda jadi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Promptly updating sold or under-offer inventory keeps portal data trustworthy and lets the agent ethically pivot inquiries toward similar active units."
+    },
+    {
+      "id": 7,
+      "question": "When publishing a residential listing on Rumah123, which headline structure typically drives higher qualified click-through rates from high-intent buyers?",
+      "category": "Digital Listing Optimization",
+      "options": [
+        {
+          "id": "A",
+          "text": "ALL-CAPS urgency slogans with multiple exclamation marks and vague pricing"
+        },
+        {
+          "id": "B",
+          "text": "Property type, key differentiator (e.g., corner unit or near MRT), district, and verified legal status"
+        },
+        {
+          "id": "C",
+          "text": "Only the developer brand name without mentioning bedrooms, land area, or location"
+        },
+        {
+          "id": "D",
+          "text": "Copying the exact template title used across twenty other listings in the city"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "High-intent property searchers scan for location, unit attributes, and legal certainty such as SHM status. Clear, descriptive titles attract qualified leads and improve portal search relevance, whereas ALL-CAPS clickbait reduces trust."
+    },
+    {
+      "id": 8,
+      "question": "Why does uploading landscape, well-lit photos plus a floor plan (denah) outperform uploading only exterior facade shots?",
+      "category": "Digital Listing Optimization",
+      "options": [
+        {
+          "id": "A",
+          "text": "Floor plans allow buyers to evaluate room flow and spatial fit before booking a viewing, reducing wasted site visits"
+        },
+        {
+          "id": "B",
+          "text": "Portals automatically hide listings that contain fewer than 50 photos regardless of quality"
+        },
+        {
+          "id": "C",
+          "text": "Floor plans legally replace the need for a physical site measurement by BPN"
+        },
+        {
+          "id": "D",
+          "text": "Exterior-only photos are banned under Indonesian advertising law"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Visual transparency helps prospective buyers self-qualify based on layout, natural light, and room proportions. This leads to higher-intent inquiries and more productive on-site viewings."
+    },
+    {
+      "id": 9,
+      "question": "During a first discovery call, a buyer says they 'just want a nice house in South Jakarta under Rp 3 billion.' What consultative question adds the most clarity?",
+      "category": "Client Advisory & Negotiation",
+      "options": [
+        {
+          "id": "A",
+          "text": "'Do you prefer paying in cash today or tomorrow?'"
+        },
+        {
+          "id": "B",
+          "text": "'Which matters most for your daily routine: proximity to MRT/offices, school access, number of bedrooms, or move-in readiness?'"
+        },
+        {
+          "id": "C",
+          "text": "'Why haven't you bought a house yet this year?'"
+        },
+        {
+          "id": "D",
+          "text": "'Can you share your bank PIN so I can verify your savings?'"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Clarifying trade-offs between commute access, layout requirements, and condition turns a broad budget statement into an actionable shortlist. It positions the agent as a trusted advisor rather than a passive door-opener."
+    },
+    {
+      "id": 10,
+      "question": "Before promoting a secondary property as 'Ready to Transact (SHM Clear)', what minimum document verification should an ethical agent perform with the owner?",
+      "category": "Compliance & Market Ethics",
+      "options": [
+        {
+          "id": "A",
+          "text": "No verification is needed; verbal assurance from a neighbor is sufficient"
+        },
+        {
+          "id": "B",
+          "text": "Review copies of the land certificate (SHM/SHGB), latest PBB-P2 receipt, owner KTP/family card, and confirm whether the certificate is currently pledged to a bank"
+        },
+        {
+          "id": "C",
+          "text": "Only check the property's Instagram geotag"
+        },
+        {
+          "id": "D",
+          "text": "Wait until after the buyer transfers 100% of the purchase price to the agent's personal account"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Confirming basic ownership documents, active PBB status, and any existing bank mortgage (hak tanggungan) prevents double-booking, hidden encumbrances, and compliance disputes later at the PPAT."
+    }
+  ]
+}

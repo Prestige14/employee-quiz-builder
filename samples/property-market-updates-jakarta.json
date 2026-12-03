@@ -1,0 +1,265 @@
+{
+  "id": "demo-06bd3f50-2c5b-422e-90d6-ae3a364c6cad",
+  "title": "Jakarta & Jabodetabek Property Market Insights (Senior)",
+  "description": "Assesses understanding of Jakarta submarket shifts, TOD infrastructure catalysts, macroeconomic KPR drivers, and primary vs secondary supply-demand dynamics.",
+  "topic": "Property Market updates in Jakarta",
+  "difficulty": "Senior",
+  "language": "English",
+  "questionCount": 10,
+  "generatedAt": "2026-12-03T06:25:26.223Z",
+  "source": "demo",
+  "model": "demo-fallback-curated-v1",
+  "attempts": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "When evaluating an apartment near an MRT station in South Jakarta versus a non-transit tower 4 km away, what structural advantage typically supports the TOD asset?",
+      "category": "Jakarta Submarket & TOD Trends",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zero monthly IPL (service charge) mandated by the city"
+        },
+        {
+          "id": "B",
+          "text": "Stronger tenant depth from CBD commuters and expatriates, supporting higher occupancy resilience and lower commute-driven vacancy"
+        },
+        {
+          "id": "C",
+          "text": "Guaranteed 15% annual net rental yield backed by the municipality"
+        },
+        {
+          "id": "D",
+          "text": "Automatic conversion from SHMSRS to landed SHM after five years"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Walkable MRT/LRT access widens the pool of white-collar and expat tenants who prioritize predictable commute times, aiding occupancy stability even when broader apartment supply is competitive."
+    },
+    {
+      "id": 2,
+      "question": "Why does Bank Indonesia's relaxed Loan-to-Value / Financing-to-Value (LTV/FTV) macroprudential policy matter differently to a first-time buyer versus a cash-rich investor?",
+      "category": "Macroeconomics & KPR Incentives",
+      "options": [
+        {
+          "id": "A",
+          "text": "Relaxed LTV/FTV allows qualifying banks to offer up to 100% financing (0% DP) for eligible borrowers, lowering the upfront cash barrier for income-strong buyers"
+        },
+        {
+          "id": "B",
+          "text": "LTV/FTV caps cash buyers at purchasing only one property per decade"
+        },
+        {
+          "id": "C",
+          "text": "LTV/FTV determines the maximum height of high-rise towers in SCBD"
+        },
+        {
+          "id": "D",
+          "text": "Relaxed LTV/FTV forces banks to waive all interest charges for 10 years"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A higher LTV/FTV ceiling reduces the mandatory down-payment hurdle—especially helpful for salaried professionals with strong monthly cash flow but limited accumulated savings—while cash buyers remain unaffected by mortgage caps."
+    },
+    {
+      "id": 3,
+      "question": "A Jakarta developer holds unsold ready-stock apartments launched four years ago. Which commercial strategy most effectively clears aged inventory without destroying brand price integrity?",
+      "category": "Primary vs Secondary Dynamics",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abandoning building maintenance so service charges drop"
+        },
+        {
+          "id": "B",
+          "text": "Bundling move-in-ready furnishings, leveraging applicable PPN DTP/KPR bank subsidies, and targeting corporate/rent-to-own demand via verified portal campaigns"
+        },
+        {
+          "id": "C",
+          "text": "Doubling the published list price while stopping all agent commissions"
+        },
+        {
+          "id": "D",
+          "text": "Converting residential strata units into unpermitted industrial factories"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Value-added bundles (turnkey interior, subsidized KPR rates, waived AJB/BPHTB promos) preserve headline price benchmarks for earlier buyers while improving real buyer affordability."
+    },
+    {
+      "id": 4,
+      "question": "An investor compares two Rp 3B Jakarta properties: Asset X yields 6.5% gross rent in a maturing TOD corridor with high office/university footfall, while Asset Y yields 3.5% gross in an oversupplied luxury enclave. What is the key risk-adjusted insight?",
+      "category": "Rental Yield & Buyer Demand",
+      "options": [
+        {
+          "id": "A",
+          "text": "Asset Y guarantees faster resale solely because its ticket size is luxury"
+        },
+        {
+          "id": "B",
+          "text": "Asset X offers stronger cash-flow coverage against KPR/holding costs and deeper tenant liquidity, whereas Asset Y relies heavily on speculative capital appreciation"
+        },
+        {
+          "id": "C",
+          "text": "Asset X is penalized with higher BPHTB because its yield exceeds 5%"
+        },
+        {
+          "id": "D",
+          "text": "Luxury enclaves never experience vacancy or service charge increases"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Higher tenant demand depth around transit, offices, and campuses cushions holding costs and improves resale liquidity, whereas low-yield oversupplied segments can tie up capital if price growth stagnates."
+    },
+    {
+      "id": 5,
+      "question": "In Jakarta's high-end South Jakarta submarkets (e.g., Kemang, Pondok Indah, Senopati), why is 'land value per sqm' often emphasized more than building depreciation in secondary valuations?",
+      "category": "Primary vs Secondary Dynamics",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because municipal zoning makes core prime land essentially irreplaceable, so buyers often price old houses near land value plus redevelopment potential"
+        },
+        {
+          "id": "B",
+          "text": "Because buildings in South Jakarta never require renovation or structural upkeep"
+        },
+        {
+          "id": "C",
+          "text": "Because PBB tax is calculated exclusively on furniture value"
+        },
+        {
+          "id": "D",
+          "text": "Because South Jakarta properties are exempt from AJB requirements"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In supply-constrained prime districts, land scarcity drives long-term value; older structures may be priced largely on lot dimensions, frontage, zoning (KDB/KLB), and road width."
+    },
+    {
+      "id": 6,
+      "question": "In Rumah123 market tracking across Greater Jakarta, why do buyers targeting mid-sized landed houses frequently look at satellite townships like BSD City, Alam Sutera, or Bekasi/Depok?",
+      "category": "Jakarta Submarket & TOD Trends",
+      "options": [
+        {
+          "id": "A",
+          "text": "Central Jakarta has banned all residential land sales to Indonesian citizens"
+        },
+        {
+          "id": "B",
+          "text": "High land prices inside core Jakarta push end-users seeking larger floor area, family amenities, and green clusters toward connected suburban townships"
+        },
+        {
+          "id": "C",
+          "text": "Satellite townships are exempt from BPHTB and PBB taxes nationwide"
+        },
+        {
+          "id": "D",
+          "text": "Suburban houses automatically grant diplomatic immunity"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Core Jakarta's land scarcity and high per-square-meter prices make landed family homes expensive, driving middle-to-upper-middle end-users toward master-planned Jabodetabek townships with toll and rail access."
+    },
+    {
+      "id": 7,
+      "question": "What has been the primary purpose of the Indonesian government's PPN DTP (Pajak Pertambahan Nilai Ditanggung Pemerintah) incentive for residential property?",
+      "category": "Macroeconomics & KPR Incentives",
+      "options": [
+        {
+          "id": "A",
+          "text": "To subsidize VAT on qualifying ready-stock new homes from registered developers, stimulating primary housing absorption and supply chain activity"
+        },
+        {
+          "id": "B",
+          "text": "To exempt secondary cash transactions between individuals from PPh Final"
+        },
+        {
+          "id": "C",
+          "text": "To replace municipal building permits (PBG) for commercial warehouses"
+        },
+        {
+          "id": "D",
+          "text": "To abolish notary/PPAT fees in DKI Jakarta"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "PPN DTP covers government-borne VAT (up to statutory price caps and handover deadlines) on qualifying ready-to-occupy primary units, accelerating inventory clearance for developers and lowering upfront costs for buyers."
+    },
+    {
+      "id": 8,
+      "question": "Why can Jakarta's secondary apartment market sometimes trade at a discount per square meter compared to newly launched primary towers nearby?",
+      "category": "Primary vs Secondary Dynamics",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secondary apartments are legally prohibited from being rented out"
+        },
+        {
+          "id": "B",
+          "text": "Older building age, existing owner urgency, unbundled renovation needs, and abundant competing resale supply often create pricing flexibility versus developer launch pricing"
+        },
+        {
+          "id": "C",
+          "text": "Banks refuse to value secondary strata units above Rp 100 million"
+        },
+        {
+          "id": "D",
+          "text": "Secondary apartments have zero land rights under Indonesian law"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Developers price new launches around current land/construction costs and marketing promos, whereas secondary pricing reflects real-time resale liquidity, building upkeep, and individual seller motivation."
+    },
+    {
+      "id": 9,
+      "question": "When comparing South Jakarta landed homes versus CBD strata apartments for an investor seeking steady cash flow, what expense must be carefully modeled for apartments?",
+      "category": "Rental Yield & Buyer Demand",
+      "options": [
+        {
+          "id": "A",
+          "text": "Monthly IPL (Iuran Pengelolaan Lingkungan) and sinking fund charges, which directly reduce net rental yield during vacant months"
+        },
+        {
+          "id": "B",
+          "text": "Agricultural land conversion fees charged monthly to condo owners"
+        },
+        {
+          "id": "C",
+          "text": "Mandatory developer royalty of 50% on every rent check"
+        },
+        {
+          "id": "D",
+          "text": "Weekly land boundary re-certification fees from BPN"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Strata apartments carry recurring IPL and sinking fund obligations paid per square meter regardless of occupancy, making realistic expense and vacancy modeling critical for net yield accuracy."
+    },
+    {
+      "id": 10,
+      "question": "Which buyer profile predominantly drives demand for Rp 1B–Rp 2.5B compact landed houses and 2BR apartments in Greater Jakarta?",
+      "category": "Jakarta Submarket & TOD Trends",
+      "options": [
+        {
+          "id": "A",
+          "text": "End-user young families and millennial/Gen-Z dual-income households prioritizing affordability and daily commute practicality"
+        },
+        {
+          "id": "B",
+          "text": "Sovereign wealth funds acquiring single suburban bedrooms"
+        },
+        {
+          "id": "C",
+          "text": "Foreign tourists purchasing short-term weekend villas without residency"
+        },
+        {
+          "id": "D",
+          "text": "Heavy logistics operators looking for container depots"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Portal search demand in the Rp 1B–Rp 2.5B sweet spot is consistently anchored by urban end-users balancing mortgage affordability with proximity to toll roads, commuter stations, and schools."
+    }
+  ]
+}

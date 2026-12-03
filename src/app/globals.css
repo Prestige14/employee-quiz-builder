@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #254993;
+  --brand-hover: #1b3770;
+  --brand-tint: #edf2fc;
+  --brand-border: #c7d6f5;
+  --surface-card: #ffffff;
+  --surface-page: #f8fafc;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system,
+    sans-serif;
+}
+
+body {
+  background-color: var(--surface-page);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+}
+
+input[type="range"].brand-slider {
+  accent-color: #254993;
+}
